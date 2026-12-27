@@ -388,7 +388,7 @@ Mods add a pane to Claude Code's sidebar. These panes show your Fabric tenant, D
 
 `/fabric-app-pane` from the `fabric-data-app` plugin follows `rayfin`: every Fabric App under the working directory, its data sources, deploy state and files.
 
-<img src="media/mods/fabric-app-pane.gif" alt="The Fabric app pane highlighting an app Claude deploys" width="720">
+<img src="media/mods/data-app-pane.gif" alt="The Fabric app pane highlighting an app Claude deploys" width="720">
 
 ### Setup
 
